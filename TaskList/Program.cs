@@ -60,6 +60,12 @@ while (true)
                 break;
             }
 
+            if (tasks[number - 1].Completed)
+            {
+                Console.WriteLine("Task is already completed.");
+                break;
+            }
+
             tasks[number - 1] = (tasks[number - 1].Title, true);
             Console.WriteLine("Task completed.");
             break;
