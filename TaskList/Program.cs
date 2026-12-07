@@ -67,7 +67,7 @@ while (true)
             }
 
             tasks[number - 1] = (tasks[number - 1].Title, true);
-            Console.WriteLine("Task completed.");
+            Console.WriteLine("Task marked as complete.");
             break;
 
         case "quit":
